@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="480.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/13" xmlns:fx="http://fxml.com/fxml/1" fx:controller="com.example.Controller">
+   <children>
+      <Label layoutX="40.0" layoutY="40.0" text="RGB7009 - Өгөгдсөн 2 оронтой тооны цифрүүдийн үржвэрийг ол.">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="40.0" layoutY="95.0" text="2 оронтой тоо оруулна уу:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="userInput" layoutX="220.0" layoutY="90.0" prefHeight="30.0" prefWidth="150.0" promptText="Энд бичнэ үү" />
+      <Button layoutX="40.0" layoutY="150.0" mnemonicParsing="false" onAction="#bodohAction" prefHeight="35.0" prefWidth="110.0" style="-fx-background-color: #1e88e5; -fx-text-fill: white;" text="Тооцоолох">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <Label fx:id="urjverResult" layoutX="40.0" layoutY="220.0" text="Үржвөр: ">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
