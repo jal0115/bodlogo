@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/13"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.RGB7120Controller"
+      style="-fx-background-color: #f0f4ff; -fx-font-family: 'Segoe UI';">
+
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+
+    <!-- Асуулт хэсэг -->
+    <VBox spacing="6" style="-fx-background-color: #dde6ff; -fx-background-radius: 10; -fx-padding: 14 18 14 18;">
+        <Label text="RGB7120 — Гурвалжин эсэх" style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #1a2f99;"/>
+        <Label text="Өгөгдсөн 3 тоогоор талаа хийсэн гурвалжинг байгуулж болох бол YES үгүй бол NO гэж хэвлэ." wrapText="true" style="-fx-font-size: 12px; -fx-text-fill: #334499;"/>
+        <Label text="Оролт: Нэг мөрөнд 3 натурал тоо зайгаар тусгаарлагдан өгөгдөнө." wrapText="true" style="-fx-font-size: 12px; -fx-text-fill: #334499;"/>
+        <Label text="Гаралт: Гурвалжин байгуулж болох бол YES, үгүй бол NO." wrapText="true" style="-fx-font-size: 12px; -fx-text-fill: #334499;"/>
+    </VBox>
+
+    <Label text="3 натурал тоо оруулах:" style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #2a3f99;"/>
+    <HBox spacing="10">
+        <TextField fx:id="input1" promptText="1-р тал" maxWidth="90"
+                   style="-fx-background-color: white; -fx-border-color: #aab8e8; -fx-border-width: 1.5; -fx-border-radius: 6; -fx-background-radius: 6; -fx-font-size: 14px;"/>
+        <TextField fx:id="input2" promptText="2-р тал" maxWidth="90"
+                   style="-fx-background-color: white; -fx-border-color: #aab8e8; -fx-border-width: 1.5; -fx-border-radius: 6; -fx-background-radius: 6; -fx-font-size: 14px;"/>
+        <TextField fx:id="input3" promptText="3-р тал" maxWidth="90"
+                   style="-fx-background-color: white; -fx-border-color: #aab8e8; -fx-border-width: 1.5; -fx-border-radius: 6; -fx-background-radius: 6; -fx-font-size: 14px;"/>
+    </HBox>
+
+    <Label fx:id="errorLabel" wrapText="true" style="-fx-text-fill: #cc2200; -fx-font-size: 12px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10">
+        <Button text="Шалгах" onAction="#handleCheck"
+                style="-fx-background-color: #3a5bd9; -fx-text-fill: white; -fx-font-size: 13px; -fx-font-weight: bold; -fx-background-radius: 7; -fx-padding: 8 24 8 24; -fx-cursor: hand;"/>
+        <Button text="Цэвэрлэх" onAction="#handleClear"
+                style="-fx-background-color: #aab8e8; -fx-text-fill: #1a2f99; -fx-font-size: 13px; -fx-font-weight: bold; -fx-background-radius: 7; -fx-padding: 8 18 8 18; -fx-cursor: hand;"/>
+    </HBox>
+
+    <Label text="Үр дүн:" style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #2a3f99;"/>
+    <Label fx:id="resultLabel" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+</VBox>

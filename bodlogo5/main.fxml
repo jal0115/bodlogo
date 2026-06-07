@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="278.0" prefWidth="366.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.PleaseProvideControllerClassName">
+   <children>
+      <Label layoutX="30.0" layoutY="47.0" style="-fx-background-color: yellow;" text="RGB7060. Өгөгдсөн англи цагаан толгойн ">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="35.0" layoutY="115.0" style="-fx-background-color: #BBDEFB;" text="Жижиг үсэг оруулна уу" />
+      <Button layoutX="239.0" layoutY="144.0" mnemonicParsing="false" onAction="#toBig" text="OK" />
+      <Label layoutX="35.0" layoutY="191.0" style="-fx-background-color: #4CAF50;" text="Том үсэг">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtResult" layoutX="122.0" layoutY="187.0" prefHeight="26.0" prefWidth="209.0" />
+      <Label layoutX="30.0" layoutY="67.0" style="-fx-background-color: yellow;" text="жижиг үсгийг том үсэгт нь шилжүүл.">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtInput" layoutX="181.0" layoutY="111.0" />
+   </children>
+</AnchorPane>

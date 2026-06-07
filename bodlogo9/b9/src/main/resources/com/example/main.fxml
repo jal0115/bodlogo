@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.StackPane?>
+
+<StackPane xmlns="http://javafx.com/javafx/13"
+           xmlns:fx="http://javafx.com/fxml/1">
+
+    <TabPane tabClosingPolicy="UNAVAILABLE">
+        <Tab text="RGB7116">
+            <fx:include source="rgb7116.fxml"/>
+        </Tab>
+        <Tab text="RGB7120">
+            <fx:include source="rgb7120.fxml"/>
+        </Tab>
+    </TabPane>
+
+</StackPane>
